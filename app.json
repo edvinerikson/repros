@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "rnsfade",
+    "slug": "rnsfade",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "dev.repro.rnsfade" },
+    "ios": { "bundleIdentifier": "dev.repro.rnsfade" }
+  }
+}

@@ -1,0 +1,13 @@
+diff --git a/android/src/main/java/com/swmansion/rnscreens/utils/FragmentTransactionKt.kt b/android/src/main/java/com/swmansion/rnscreens/utils/FragmentTransactionKt.kt
+index c80aff1164c453796f18a0b21dcf04b277384fdb..8852955c4884b70e9de8659e6dfe8bf12d66a88d 100644
+--- a/android/src/main/java/com/swmansion/rnscreens/utils/FragmentTransactionKt.kt
++++ b/android/src/main/java/com/swmansion/rnscreens/utils/FragmentTransactionKt.kt
+@@ -71,7 +71,7 @@ internal fun FragmentTransaction.setTweenAnimations(
+ 
+             StackAnimation.FADE ->
+                 this.setCustomAnimations(
+-                    R.anim.rns_fade_in,
++                    R.anim.rns_no_animation_20,
+                     R.anim.rns_fade_out,
+                 )
+ 
