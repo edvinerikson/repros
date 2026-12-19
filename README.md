@@ -25,7 +25,7 @@ the same.
 - react-native 0.89.1, expo 59.0.4, react 19.3.0
 - @shopify/react-native-skia 2.14.0 (only to make a screen slow to draw)
 - New Architecture (the default), Hermes
-- Device: Samsung Galaxy A32 (SM-A325F), Android 13
+- Device: Samsung Galaxy A32, Android 13
 
 ## Run (release build)
 
